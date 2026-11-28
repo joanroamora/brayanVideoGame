@@ -1,14 +1,14 @@
 # brayanVideoGame 🕹️
 
-**BRAYAN 16 BIT — Edición Bogotá (Capítulo 1 Completo: Mundos 1-1 a 1-4)**
+**BRAYAN 16 BIT — Edición Bogotá (Capítulos 1 y 2: Mundos 1-1 a 2-5 Parte 2)**
 
-Juego de plataformas y acción retro de 16 bits estilo SNES ambientado en Bogotá, Colombia (Carrera 7ª, TransMilenio, Portal Sur y Bosa Piamonte). Construido con **HTML5 Canvas + ES Modules nativos** (cero frameworks pesados, cero dependencias externas, arquitectura modular por *stages* replicable y escalable).
+Juego de plataformas, acción y sátira retro de 16 bits estilo SNES ambientado en Bogotá, Colombia (Carrera 7ª, TransMilenio, Portal Sur, Bosa Piamonte, Oficinas Públicas, Centro Internacional, Bosa La Esperanza, Plaza de Bolívar y La Candelaria). Construido con **HTML5 Canvas + ES Modules nativos** (cero frameworks pesados, cero dependencias externas, arquitectura modular por *stages* replicable y escalable).
 
 ---
 
 ## 🎮 Características
 
-- **Pixel Art 16-Bit Auténtico**: 39 sprites y fondos originales en estilo SNES (Brayan con sus poses y maletín, Ñero con cuchillo, Doña de la Chaza, Activistas, Cosquillero, Jefe del Fruver, Colados, Cantante Callejero, Capuchos con Molotov, Helicóptero y Jefe Final de Piamonte, además de escenarios de Carrera 7ª, TransMilenio, Estación Calle 26, Portal Sur y Bosa Piamonte).
+- **Pixel Art 16-Bit Auténtico**: Más de **107 sprites y fondos** en estilo SNES (Brayan con 4 guardarropas distintos: traje de abogado, camiseta Pintuco/pantaloneta/chanclas, ropa cómoda+gorra amarilla y poses caricaturescas de marcha; además de bodegueros, lagartos, perros callejeros, fanáticos idólatras, 3 jefes finales y escenarios reales de Bogotá).
 - **Capítulo 1 Completo + Cinemáticas**:
   - **Intro Lobby → Mundo 1-1**: Carrera 7ª hasta Plaza de Bolívar.
   - **Mundo 1-2**: Trayecto de ~52 s en TransMilenio hora pico (Celular, Cosquillero, Gas Verde).
@@ -22,7 +22,10 @@ Juego de plataformas y acción retro de 16 bits estilo SNES ambientado en Bogot�
   - **Mundo 2-3**: Acera de 3 carriles por la Carrera 7ª (Centro Internacional) con escenografía larga sin repetición (6 paneles arquitectónicos: Estación Museo Nacional, Torres Tequendama, Museo Nacional, Torres & C.C. San Martín, Torre Colpatria / Edificio Púrpura nocturno y Plazoleta Centro Internacional), motos Rappi/AK R200, skaters, ñeros y poder **¡CHITE!** con burbuja expansiva y recarga.
   - **Cinemática `2-3 → 2-4`**: Llegada nocturna de Brayan a **Bosa La Esperanza (Interior 92)** a descansar y despertar al día siguiente en **camiseta de Pintuco, pantaloneta y chanclas**.
   - **Mundo 2-4**: Recorrido largo **ida y vuelta** por **Bosa La Esperanza** (6 paneles continuos sin repetición: Interior 92, Panadería Pau Pan R.D., Parque de Bosa La Esperanza, Cuadra Cra. 78g con camionetas, Colegio Cl. 77A Sur y Tienda La Esperanza) escapando de **perros callejeros perseguidores**, bicitaxis, vecinas y balones, comprando el almuerzo y regresando a **Interior 92**.
-  - **Cinemática `2-4 → 2-5` (Intro Mundo 2-5)**: Al llegar a Interior 92, Brayan recibe un mensaje de texto de Majo Piza en su celular citándolo al día siguiente a empezar a trabajar con *"ropa cómoda y gorra para el sol"*.
+  - **Cinemática `2-4 → 2-5` (Intro Mundo 2-5)**: Al llegar a Interior 92, Brayan recibe los mensajes de Majo Piza citándolo al día siguiente con *"ropa cómoda y gorra para el sol"* para su primer trabajo: asistir a la Gran Manifestación en la Plaza de Bolívar.
+  - **Mundo 2-5 (Parte 1)**: Plaza de Bolívar con tarima, caricatura del Líder Intergaláctico dando discurso, señalizadora con banderines de 4 colores (**Rojo** Cartel *"¡Muerte al Macho!"*, **Verde** Danza exótica por las minorías, **Azul** Megáfono con arengas y **Blanco** Adulación cósmica), ráfagas rápidas, banderines dobles simultáneos y amagues en Modo Pesado.
+  - **Cinemática `2-5 Parte 1 → Parte 2`**: Majo Piza anuncia que el Líder Intergaláctico baja de la tarima para contagiar el *Virus de la Vida* rumbo a Marte.
+  - **Mundo 2-5 (Parte 2)**: Calle del Centro de Bogotá (La Candelaria + Monserrate) abriéndose paso entre la fanaticada idólatra, derrotando a **Jefe 1: Ministro 1** (arnés de cuero y látigo) y **Jefe 2: Ricardo Roa** (barriles de Ecopetrol con iguana flaca y raquítica), hasta llegar a tocar físicamente al Líder Intergaláctico.
 - **Arquitectura Modular por Stages**: Motor ligero basado en `StageManager` listo para agregar el Capítulo 2 (`world2_1`, jefes, cinemáticas) sin duplicar lógica.
 - **Zero Dependencias / ES Modules Nativos**: Funciona con `node server.js` en local o empaquetado a un único HTML autocontenido con `node scripts/build-standalone.js`.
 - **Audio Sintetizado Chiptune**: Efectos SFX generados proceduralmente con Web Audio API.

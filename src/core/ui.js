@@ -17,6 +17,7 @@ export const DOM = {
   world2Controls: document.getElementById('world2-controls'),
   world4Controls: document.getElementById('world4-controls'),
   world23Controls: document.getElementById('world23-controls'),
+  world25Controls: document.getElementById('world25-controls'),
   overlay: document.getElementById('game-overlay'),
   curtain: document.getElementById('transition-curtain'),
   btnEs: document.getElementById('btn-es'),
@@ -32,6 +33,8 @@ export const DOM = {
   stagePick2_2: document.getElementById('stage-pick-2-2'),
   stagePick2_3: document.getElementById('stage-pick-2-3'),
   stagePick2_4: document.getElementById('stage-pick-2-4'),
+  stagePick2_5: document.getElementById('stage-pick-2-5'),
+  stagePick2_5P2: document.getElementById('stage-pick-2-5-p2'),
   quizOverlay: document.getElementById('quiz-overlay'),
   quizTitle: document.getElementById('quiz-title'),
   quizQuestion: document.getElementById('quiz-question'),
@@ -51,6 +54,8 @@ export const DOM = {
   btnW4Menu: document.getElementById('btn-w4-menu'),
   btnW23Pause: document.getElementById('btn-w23-pause'),
   btnW23Menu: document.getElementById('btn-w23-menu'),
+  btnW25Pause: document.getElementById('btn-w25-pause'),
+  btnW25Menu: document.getElementById('btn-w25-menu'),
   ovBtnPrimary: document.getElementById('ov-btn-primary'),
   ovBtnMenu: document.getElementById('ov-btn-menu'),
   ovTitle: document.getElementById('ov-title'),
@@ -107,6 +112,8 @@ export function applySharedLocalization() {
   DOM.stagePick2_2.textContent = L.stage2_2Label;
   DOM.stagePick2_3.textContent = L.stage2_3Label;
   if (DOM.stagePick2_4) DOM.stagePick2_4.textContent = L.stage2_4Label;
+  if (DOM.stagePick2_5) DOM.stagePick2_5.textContent = L.stage2_5Label;
+  if (DOM.stagePick2_5P2) DOM.stagePick2_5P2.textContent = L.stage2_5P2Label;
   DOM.btnPlay.textContent = L.playBtn;
   document.getElementById('t-controls-hint').textContent = STATE.isMobile ? L.hintMobile : L.hintDesktop;
   DOM.skipBtn.textContent = L.skipBtn;
@@ -118,11 +125,20 @@ export function applySharedLocalization() {
   document.getElementById('t-w4-attack').textContent = L.w4AttackBtn;
   const w23ChiteEl = document.getElementById('t-w23-chite');
   if (w23ChiteEl) w23ChiteEl.textContent = L.w23ChiteBtn;
+  const w25Red = document.getElementById('t-w25-red');
+  if (w25Red) w25Red.textContent = L.w25BtnRed;
+  const w25Green = document.getElementById('t-w25-green');
+  if (w25Green) w25Green.textContent = L.w25BtnGreen;
+  const w25Blue = document.getElementById('t-w25-blue');
+  if (w25Blue) w25Blue.textContent = L.w25BtnBlue;
+  const w25White = document.getElementById('t-w25-white');
+  if (w25White) w25White.textContent = L.w25BtnWhite;
   DOM.btnReplayIntro.textContent = L.replayIntro;
   DOM.btnBackMenu.textContent = L.backMenu;
   DOM.btnW2Menu.textContent = L.backMenu;
   DOM.btnW4Menu.textContent = L.backMenu;
   if (DOM.btnW23Menu) DOM.btnW23Menu.textContent = L.backMenu;
+  if (DOM.btnW25Menu) DOM.btnW25Menu.textContent = L.backMenu;
   DOM.ovBtnMenu.textContent = L.backMenu;
 
   DOM.btnEs.classList.toggle('active', STATE.lang === 'es');

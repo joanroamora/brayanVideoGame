@@ -271,6 +271,23 @@ export const SFX = (() => {
     roosterMorning() {
       // Cheerful Bogotá morning sunrise arpeggio!
       [392, 493, 587, 784, 987].forEach((f, i) => tone(f, 0.12, 'triangle', 0.075, i * 0.09));
+    },
+    flagRaise() {
+      // Crisp military/rally whistle chirp when Zuleta hoists a colored signal flag!
+      tone(740, 0.07, 'square', 0.075, 0, 1180);
+      tone(1180, 0.09, 'triangle', 0.07, 0.06, 1320);
+    },
+    megaphoneBlast() {
+      // Lo-fi 16-bit megaphone squawk + chant buzz!
+      tone(420, 0.08, 'sawtooth', 0.08, 0, 620);
+      noise(0.08, 0.05);
+      tone(620, 0.12, 'square', 0.07, 0.07, 480);
+    },
+    crowdCheer() {
+      // Stadium/plaza cheering burst!
+      noise(0.18, 0.055);
+      tone(523, 0.09, 'triangle', 0.065, 0.02, 784);
+      tone(784, 0.14, 'triangle', 0.065, 0.10, 1046);
     }
   };
 })();

@@ -642,7 +642,8 @@ body {
 #world1-controls,
 #world2-controls,
 #world4-controls,
-#world23-controls {
+#world23-controls,
+#world25-controls {
   display: none;
   width: 100%;
   max-width: 960px;
@@ -733,6 +734,45 @@ body {
   padding: 10px 14px;
   font-size: clamp(8px, 1.7vw, 11px);
   box-shadow: 0 0 12px rgba(34, 211, 238, 0.45), 2px 2px 0 #000;
+}
+
+.w25-flag-group {
+  gap: 8px;
+}
+
+.touch-btn.flag-red-btn {
+  background: linear-gradient(180deg, #ef4444 0%, #991b1b 100%);
+  color: #fff;
+  border-color: #fecaca;
+  padding: 10px 13px;
+  font-size: clamp(8px, 1.6vw, 10px);
+  text-shadow: 1px 1px 0 #000;
+}
+
+.touch-btn.flag-green-btn {
+  background: linear-gradient(180deg, #22c55e 0%, #15803d 100%);
+  color: #fff;
+  border-color: #bbf7d0;
+  padding: 10px 13px;
+  font-size: clamp(8px, 1.6vw, 10px);
+  text-shadow: 1px 1px 0 #000;
+}
+
+.touch-btn.flag-blue-btn {
+  background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 100%);
+  color: #fff;
+  border-color: #bfdbfe;
+  padding: 10px 13px;
+  font-size: clamp(8px, 1.6vw, 10px);
+  text-shadow: 1px 1px 0 #000;
+}
+
+.touch-btn.flag-white-btn {
+  background: linear-gradient(180deg, #f8fafc 0%, #cbd5e1 100%);
+  color: #0f172a;
+  border-color: #facc15;
+  padding: 10px 13px;
+  font-size: clamp(8px, 1.6vw, 10px);
 }
 
 .touch-btn:active,
