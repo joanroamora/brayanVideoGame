@@ -22,6 +22,15 @@ export const ASSET_MANIFEST = {
   bg_septima_ci_4: './assets/backgrounds/world_2_3_septima_4.jpg',
   bg_septima_ci_5: './assets/backgrounds/world_2_3_septima_5.jpg',
   bg_septima_ci_6: './assets/backgrounds/world_2_3_septima_6.jpg',
+  bg_esperanza_1_night: './assets/backgrounds/world_2_4_esperanza_1_night.jpg',
+  bg_esperanza_1: './assets/backgrounds/world_2_4_esperanza_1.jpg',
+  bg_esperanza_2: './assets/backgrounds/world_2_4_esperanza_2.jpg',
+  bg_esperanza_3: './assets/backgrounds/world_2_4_esperanza_3.jpg',
+  bg_esperanza_4: './assets/backgrounds/world_2_4_esperanza_4.jpg',
+  bg_esperanza_5: './assets/backgrounds/world_2_4_esperanza_5.jpg',
+  bg_esperanza_6: './assets/backgrounds/world_2_4_esperanza_6.jpg',
+  bg_plaza_bolivar: './assets/backgrounds/world_2_5_plaza_bolivar.jpg',
+  bg_centro_bogota: './assets/backgrounds/world_2_5_centro_bogota.jpg',
 
   // Player sprites (Brayan)
   brayan_idle: './assets/sprites/player/brayan_idle.png',
@@ -33,6 +42,22 @@ export const ASSET_MANIFEST = {
   brayan_phone: './assets/sprites/player/brayan_phone.png',
   brayan_firm: './assets/sprites/player/brayan_firm.png',
   brayan_briefcase: './assets/sprites/player/brayan_briefcase.png',
+  brayan_pintuco_idle: './assets/sprites/player/brayan_pintuco_idle.png',
+  brayan_pintuco_walk1: './assets/sprites/player/brayan_pintuco_walk1.png',
+  brayan_pintuco_walk2: './assets/sprites/player/brayan_pintuco_walk2.png',
+  brayan_pintuco_bag1: './assets/sprites/player/brayan_pintuco_bag1.png',
+  brayan_pintuco_bag2: './assets/sprites/player/brayan_pintuco_bag2.png',
+  brayan_pintuco_phone: './assets/sprites/player/brayan_pintuco_phone.png',
+  brayan_rally_idle: './assets/sprites/player/brayan_rally_idle.png',
+  brayan_rally_red: './assets/sprites/player/brayan_rally_red.png',
+  brayan_rally_green_1: './assets/sprites/player/brayan_rally_green_1.png',
+  brayan_rally_green_2: './assets/sprites/player/brayan_rally_green_2.png',
+  brayan_rally_blue: './assets/sprites/player/brayan_rally_blue.png',
+  brayan_rally_white: './assets/sprites/player/brayan_rally_white.png',
+  brayan_rally_walk1: './assets/sprites/player/brayan_rally_walk1.png',
+  brayan_rally_walk2: './assets/sprites/player/brayan_rally_walk2.png',
+  brayan_rally_attack: './assets/sprites/player/brayan_rally_attack.png',
+  brayan_rally_ko: './assets/sprites/player/brayan_rally_ko.png',
 
   // Enemy sprites
   nero_walk: './assets/sprites/enemies/nero_walk.png',
@@ -59,12 +84,23 @@ export const ASSET_MANIFEST = {
   nero_runner: './assets/sprites/enemies/nero_runner.png',
   nero_smoker: './assets/sprites/enemies/nero_smoker.png',
   skater_7a: './assets/sprites/enemies/skater_7a.png',
+  perro_barrio: './assets/sprites/enemies/perro_barrio.png',
+  perro_barrio_2: './assets/sprites/enemies/perro_barrio_2.png',
+  bicitaxi_bosa: './assets/sprites/enemies/bicitaxi_bosa.png',
+  vecina_barrio: './assets/sprites/enemies/vecina_barrio.png',
+  balon_barrio: './assets/sprites/enemies/balon_barrio.png',
   act_walk1: './assets/sprites/enemies/act_walk1.png',
   act_walk2: './assets/sprites/enemies/act_walk2.png',
   act_throw: './assets/sprites/enemies/act_throw.png',
   act_spray_high: './assets/sprites/enemies/act_spray_high.png',
   act_spray_low: './assets/sprites/enemies/act_spray_low.png',
   act_sign_up: './assets/sprites/enemies/act_sign_up.png',
+  fanatico_petro: './assets/sprites/enemies/fanatico_petro.png',
+  ministro1_idle: './assets/sprites/enemies/ministro1_idle.png',
+  ministro1_whip: './assets/sprites/enemies/ministro1_whip.png',
+  ministro2_roa: './assets/sprites/enemies/ministro2_roa.png',
+  ministro2_roa_throw: './assets/sprites/enemies/ministro2_roa_throw.png',
+  barrel_ecopetrol: './assets/sprites/enemies/barrel_ecopetrol.png',
 
   // NPC & Cutscene cast sprites
   chaza_lady: './assets/sprites/npcs/chaza_lady.png',
@@ -78,7 +114,10 @@ export const ASSET_MANIFEST = {
   reporter: './assets/sprites/npcs/reporter.png',
   cameraman: './assets/sprites/npcs/cameraman.png',
   passenger_gas: './assets/sprites/npcs/passenger_gas.png',
-  cantante_transmi: './assets/sprites/npcs/cantante_transmi.png'
+  cantante_transmi: './assets/sprites/npcs/cantante_transmi.png',
+  petro_speech_1: './assets/sprites/npcs/petro_speech_1.png',
+  petro_speech_2: './assets/sprites/npcs/petro_speech_2.png',
+  zuleta_flag: './assets/sprites/npcs/zuleta_flag.png'
 };
 
 export const IMGS = {};

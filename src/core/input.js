@@ -52,6 +52,9 @@ export function initGlobalInputs() {
   DOM.stagePick2_1.addEventListener('click', () => stageManager.handleAction('PICK_STAGE_2_1'));
   DOM.stagePick2_2.addEventListener('click', () => stageManager.handleAction('PICK_STAGE_2_2'));
   DOM.stagePick2_3.addEventListener('click', () => stageManager.handleAction('PICK_STAGE_2_3'));
+  if (DOM.stagePick2_4) DOM.stagePick2_4.addEventListener('click', () => stageManager.handleAction('PICK_STAGE_2_4'));
+  if (DOM.stagePick2_5) DOM.stagePick2_5.addEventListener('click', () => stageManager.handleAction('PICK_STAGE_2_5'));
+  if (DOM.stagePick2_5P2) DOM.stagePick2_5P2.addEventListener('click', () => stageManager.handleAction('PICK_STAGE_2_5_P2'));
   DOM.btnPlay.addEventListener('click', () => stageManager.handleAction('START_GAME'));
 
   // Interactive Quiz options (Cutscene 2-1 -> 2-2)
@@ -71,10 +74,17 @@ export function initGlobalInputs() {
   DOM.btnW2Pause.addEventListener('click', () => stageManager.handleAction('TOGGLE_PAUSE'));
   DOM.btnW4Pause.addEventListener('click', () => stageManager.handleAction('TOGGLE_PAUSE'));
   if (DOM.btnW23Pause) DOM.btnW23Pause.addEventListener('click', () => stageManager.handleAction('TOGGLE_PAUSE'));
+  if (DOM.btnW25Pause) DOM.btnW25Pause.addEventListener('click', () => stageManager.handleAction('TOGGLE_PAUSE'));
 
   DOM.btnReplayIntro.addEventListener('click', () => {
     SFX.select();
-    stageManager.goTo(stageManager.activeName === 'WORLD_1_3' ? 'CUTSCENE_1_2_TO_1_3' : 'INTRO_CUTSCENE');
+    const map = {
+      WORLD_1_3: 'CUTSCENE_1_2_TO_1_3',
+      WORLD_2_1: 'CUTSCENE_1_4_TO_2_1',
+      WORLD_2_2: 'CUTSCENE_2_1_TO_2_2',
+      WORLD_2_4: 'CUTSCENE_2_3_TO_2_4'
+    };
+    stageManager.goTo(map[stageManager.activeName] || 'INTRO_CUTSCENE');
   });
 
   const goMenu = () => {
@@ -85,6 +95,7 @@ export function initGlobalInputs() {
   DOM.btnW2Menu.addEventListener('click', goMenu);
   DOM.btnW4Menu.addEventListener('click', goMenu);
   if (DOM.btnW23Menu) DOM.btnW23Menu.addEventListener('click', goMenu);
+  if (DOM.btnW25Menu) DOM.btnW25Menu.addEventListener('click', goMenu);
   DOM.ovBtnMenu.addEventListener('click', goMenu);
   DOM.ovBtnPrimary.addEventListener('click', () => stageManager.handleAction('OVERLAY_PRIMARY'));
 
@@ -112,6 +123,12 @@ export function initGlobalInputs() {
   bindTouchHold('btn-w23-left', 'left');
   bindTouchHold('btn-w23-right', 'right');
   bindTouchHold('btn-w23-chite', 'chite');
+
+  // Touch / Pointer Controls — World 2-5 (Plaza de Bolívar 4-Flag Caricature Rally)
+  bindTouchHold('btn-w25-red', 'flag_red');
+  bindTouchHold('btn-w25-green', 'flag_green');
+  bindTouchHold('btn-w25-blue', 'flag_blue');
+  bindTouchHold('btn-w25-white', 'flag_white');
 
   // Keyboard routing
   window.addEventListener('keydown', (e) => {

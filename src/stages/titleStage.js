@@ -20,6 +20,9 @@ function pickStartStage(targetStage) {
   DOM.stagePick2_1.classList.toggle('active', targetStage === 'CUTSCENE_1_4_TO_2_1');
   DOM.stagePick2_2.classList.toggle('active', targetStage === 'CUTSCENE_2_1_TO_2_2');
   DOM.stagePick2_3.classList.toggle('active', targetStage === 'CUTSCENE_2_2_TO_2_3');
+  if (DOM.stagePick2_4) DOM.stagePick2_4.classList.toggle('active', targetStage === 'CUTSCENE_2_3_TO_2_4');
+  if (DOM.stagePick2_5) DOM.stagePick2_5.classList.toggle('active', targetStage === 'CUTSCENE_2_4_TO_2_5');
+  if (DOM.stagePick2_5P2) DOM.stagePick2_5P2.classList.toggle('active', targetStage === 'CUTSCENE_2_5_P1_TO_P2');
   SFX.blip();
 }
 
@@ -37,6 +40,7 @@ export const titleStage = {
     DOM.world2Controls.style.display = 'none';
     DOM.world4Controls.style.display = 'none';
     if (DOM.world23Controls) DOM.world23Controls.style.display = 'none';
+    if (DOM.world25Controls) DOM.world25Controls.style.display = 'none';
     hideOverlay();
   },
 
@@ -54,6 +58,9 @@ export const titleStage = {
     else if (action === 'PICK_STAGE_2_1') pickStartStage('CUTSCENE_1_4_TO_2_1');
     else if (action === 'PICK_STAGE_2_2') pickStartStage('CUTSCENE_2_1_TO_2_2');
     else if (action === 'PICK_STAGE_2_3') pickStartStage('CUTSCENE_2_2_TO_2_3');
+    else if (action === 'PICK_STAGE_2_4') pickStartStage('CUTSCENE_2_3_TO_2_4');
+    else if (action === 'PICK_STAGE_2_5') pickStartStage('CUTSCENE_2_4_TO_2_5');
+    else if (action === 'PICK_STAGE_2_5_P2') pickStartStage('CUTSCENE_2_5_P1_TO_P2');
     else if (action === 'START_GAME') {
       SFX.start();
       stageManager.goTo(STATE.startStage || 'INTRO_CUTSCENE');
@@ -70,6 +77,9 @@ export const titleStage = {
     if (k === '5') pickStartStage('CUTSCENE_1_4_TO_2_1');
     if (k === '6') pickStartStage('CUTSCENE_2_1_TO_2_2');
     if (k === '7') pickStartStage('CUTSCENE_2_2_TO_2_3');
+    if (k === '8') pickStartStage('CUTSCENE_2_3_TO_2_4');
+    if (k === '9') pickStartStage('CUTSCENE_2_4_TO_2_5');
+    if (k === '0') pickStartStage('CUTSCENE_2_5_P1_TO_P2');
     if (k === 'enter' || k === ' ') {
       e.preventDefault();
       this.onAction('START_GAME');
